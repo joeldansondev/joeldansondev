@@ -49,7 +49,6 @@
 To become a top-tier software engineer. The plan: **learn deeply, build publicly, ship consistently.**
 
 - [x] Start the Python journey
-- [ ] Publish my portfolio website
 - [ ] Ship polished projects with full READMEs
 - [ ] Build consistent daily commits
 - [ ] Grow my network and public presence
@@ -60,6 +59,7 @@ To become a top-tier software engineer. The plan: **learn deeply, build publicly
 
 [<img align="left" alt="Joel | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
 <img align="left" alt="Joel | Telegram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/telegram.svg" />
+<img align="left" alt="Joel | Email" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />
 <!-- Add your own links below once you have them:
 [<img align="left" alt="Joel | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
 [<img align="left" alt="Joel | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
